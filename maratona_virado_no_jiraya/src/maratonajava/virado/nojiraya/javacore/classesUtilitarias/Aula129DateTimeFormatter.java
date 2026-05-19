@@ -43,5 +43,6 @@ public class Aula129DateTimeFormatter {
 		DateTimeFormatter formatterJapao = DateTimeFormatter.ofPattern("yyyy/MM/dd");
 		String formatJapao = LocalDate.now().format(formatterJapao);
 		System.out.println(formatJapao);
+		System.out.println(formatJapao);
 	}
 }

@@ -47,6 +47,7 @@ public class Aula128ZonasDateTime {
 		LocalDate meijiEraLocalDate = LocalDate.of(1900, 2, 1);
 		JapaneseDate meijiEra = JapaneseDate.from(meijiEraLocalDate);
 		System.out.println(meijiEra);
+		System.out.println(meijiEra);
 	
 	}
 }
