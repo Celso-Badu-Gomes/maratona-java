@@ -1,0 +1,24 @@
+package maratonajava.virado.nojiraya.javacore.classesUtilitarias.Regex;
+
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+public class Aula131Pt01PatternMatcher {
+	public static void main(String[] args) {
+		String regex = "aba";
+		String texto = "abaaba";
+		String texto2 = "abababa";
+
+		Pattern pattern = Pattern.compile(regex);
+		Matcher matcher = pattern.matcher(texto2);
+
+		System.out.println("texto:  " + texto2);
+		System.out.println("indice: 123456789 ");
+		System.out.println("regex " + regex);
+		System.out.println("posicoes encontradas");
+
+		while (matcher.find()) {
+			System.out.print(matcher.start() + " ");
+		}
+	}
+}
